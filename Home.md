@@ -30,5 +30,3 @@ There's to parts to get going
 10. npm install react-material-ui-carousel
 
 And done!!
-
-Thank for reading!! Support by following me if you like itヾ(≧▽≦*)o
