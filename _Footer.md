@@ -1,0 +1,1 @@
+Thank for reading!! Support by following me if you like itヾ(≧▽≦*)o
